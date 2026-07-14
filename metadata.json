@@ -1,0 +1,6 @@
+{
+  "name": "Kahoot Bot Spawner",
+  "description": "Spawn custom bots into Kahoot live quiz games easily with real-time logs, customizable name patterns, and automated actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
